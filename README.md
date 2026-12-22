@@ -1,8 +1,8 @@
 <h1 align="center">Hi👋</h1>
 
 <p align="center">
-  <b>Go + infrastructure</b><br>
-  I’m creating Go services and trying to make sure they don’t crash in production.
+  <b>Go &amp; Python · Infrastructure · LLM evaluation</b><br>
+  I build backend services in Go and use Python and Langfuse to test AI agents.
 </p>
 
 <p align="center">
@@ -15,6 +15,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
@@ -31,6 +32,7 @@
 </p>
 
 <p>
+  <img src="https://img.shields.io/badge/Langfuse-111827?style=for-the-badge&logo=langfuse&logoColor=white" alt="Langfuse" />
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
   <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white" />
